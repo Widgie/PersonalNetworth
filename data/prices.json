@@ -1,13 +1,13 @@
 {
  "crypto": {
   "BTC": {
-   "as_of": "2026-12-04T10:38:27+00:00",
-   "price_gbp": 39763,
+   "as_of": "2026-12-04T15:59:21+00:00",
+   "price_gbp": 39390,
    "source": "coingecko"
   },
   "ETH": {
-   "as_of": "2026-12-04T10:38:27+00:00",
-   "price_gbp": 1217.88,
+   "as_of": "2026-12-04T15:59:21+00:00",
+   "price_gbp": 1200.04,
    "source": "coingecko"
   }
  },
@@ -31,13 +31,13 @@
    "source": "ft"
   },
   "GB00B2PB2C75": {
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "currency": "GBX",
-     "price_gbp": 3.0675,
-     "raw": 306.75,
+     "price_gbp": 3.0718,
+     "raw": 307.18,
      "ref": "GB00B2PB2C75:GBP"
     },
     "yahoo": {
@@ -45,7 +45,7 @@
     }
    },
    "name": "7IM AAP Adventurous C Acc",
-   "price_gbp": 3.0675,
+   "price_gbp": 3.0718,
    "source": "ft"
   },
   "GB00B2Q6HW61": {
@@ -319,5 +319,5 @@
    "source": "ft"
   }
  },
- "generated_at": "2026-12-04T10:38:35+00:00"
+ "generated_at": "2026-12-04T15:59:36+00:00"
 }
