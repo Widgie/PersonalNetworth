@@ -1,41 +1,41 @@
 # Feed report
 
-Generated 2026-12-04T15:59:36+00:00
+Generated 2026-12-05T02:53:29+00:00
 
 Funds priced: 17/17
 
 | ISIN | Fund | ft | yahoo |
 |---|---|---|---|
 | GB00B2PB2C75 | 7IM AAP Adventurous C Acc | 307.18 GBX @ 2026-12-04 | FAIL |
-| GB00B4W52V57 | AXA Framlington Global Technology Z Acc | 1134.0 GBX @ 2026-12-03 | FAIL |
-| GB00B6WZJX05 | AXA Framlington Health Z Acc | 518.0 GBX @ 2026-12-03 | FAIL |
-| GB00BJS8SF95 | Fidelity Index UK P Acc | 256.06 GBX @ 2026-12-03 | FAIL |
-| GB00B2Q6HW61 | L&G International Index Trust I Acc | 370.4 GBX @ 2026-12-03 | FAIL |
-| GB00B4TL2D89 | M&G Emerging Markets Bond I Inc | 106.21 GBX @ 2026-12-03 | FAIL |
-| GB00B706FQ75 | M&G Global Strategic Value I Inc | 335.23 GBX @ 2026-12-03 | FAIL |
-| GB00B5B74684 | Vanguard FTSE UK Equity Income Index Inc | 244.22 GBP @ 2026-12-03 | FAIL |
-| GB00BRJZVL27 | AXA Framlington Biotech Z Inc | 250.8 GBX @ 2026-12-03 | FAIL |
-| GB00B5MQXC30 | AXA Framlington Global Technology Z Inc | 1134.0 GBX @ 2026-12-03 | FAIL |
-| GB00BP8RY614 | Fidelity Index UK P Inc | 168.8 GBX @ 2026-12-03 | FAIL |
-| GB00B7PHDP01 | HSBC Global Strategy Balanced C Inc | 2.43 GBP @ 2026-12-03 | FAIL |
-| GB00B80QGT40 | HSBC Pacific Index C Acc | 10.24 GBP @ 2026-12-03 | FAIL |
-| GB00B6QR2553 | Jupiter UK Income I Inc | 842.48 GBX @ 2026-12-03 | FAIL |
-| GB00B83LW328 | L&G Global Equity Index I Acc | 668.4 GBX @ 2026-12-03 | FAIL |
-| GB00B0CNH270 | L&G Global Health & Pharmaceuticals Index I Inc | 116.6 GBX @ 2026-12-03 | FAIL |
-| GB00B5B74S01 | Vanguard US Equity Index Inc | 1027.93 GBP @ 2026-12-03 | FAIL |
+| GB00B4W52V57 | AXA Framlington Global Technology Z Acc | 1131.0 GBX @ 2026-12-04 | FAIL |
+| GB00B6WZJX05 | AXA Framlington Health Z Acc | 516.8 GBX @ 2026-12-04 | FAIL |
+| GB00BJS8SF95 | Fidelity Index UK P Acc | 257.39 GBX @ 2026-12-04 | FAIL |
+| GB00B2Q6HW61 | L&G International Index Trust I Acc | 367.4 GBX @ 2026-12-04 | FAIL |
+| GB00B4TL2D89 | M&G Emerging Markets Bond I Inc | 106.18 GBX @ 2026-12-04 | FAIL |
+| GB00B706FQ75 | M&G Global Strategic Value I Inc | 337.25 GBX @ 2026-12-04 | FAIL |
+| GB00B5B74684 | Vanguard FTSE UK Equity Income Index Inc | 245.59 GBP @ 2026-12-04 | FAIL |
+| GB00BRJZVL27 | AXA Framlington Biotech Z Inc | 252.0 GBX @ 2026-12-04 | FAIL |
+| GB00B5MQXC30 | AXA Framlington Global Technology Z Inc | 1131.0 GBX @ 2026-12-04 | FAIL |
+| GB00BP8RY614 | Fidelity Index UK P Inc | 169.68 GBX @ 2026-12-04 | FAIL |
+| GB00B7PHDP01 | HSBC Global Strategy Balanced C Inc | 2.44 GBP @ 2026-12-04 | FAIL |
+| GB00B80QGT40 | HSBC Pacific Index C Acc | 10.06 GBP @ 2026-12-04 | FAIL |
+| GB00B6QR2553 | Jupiter UK Income I Inc | 846.79 GBX @ 2026-12-04 | FAIL |
+| GB00B83LW328 | L&G Global Equity Index I Acc | 663.4 GBX @ 2026-12-04 | FAIL |
+| GB00B0CNH270 | L&G Global Health & Pharmaceuticals Index I Inc | 117.7 GBX @ 2026-12-04 | FAIL |
+| GB00B5B74S01 | Vanguard US Equity Index Inc | 1012.3 GBP @ 2026-12-04 | FAIL |
 
 ## Crypto
 
 ```
 {
  "BTC": {
-  "price_gbp": 39390,
-  "as_of": "2026-12-04T15:59:21+00:00",
+  "price_gbp": 33611,
+  "as_of": "2026-12-05T02:53:24+00:00",
   "source": "coingecko"
  },
  "ETH": {
-  "price_gbp": 1200.04,
-  "as_of": "2026-12-04T15:59:21+00:00",
+  "price_gbp": 1056.96,
+  "as_of": "2026-12-05T02:53:24+00:00",
   "source": "coingecko"
  }
 }
