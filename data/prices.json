@@ -1,13 +1,13 @@
 {
  "crypto": {
   "BTC": {
-   "as_of": "2026-12-15T03:43:26+00:00",
-   "price_gbp": 35186,
+   "as_of": "2026-12-15T15:24:34+00:00",
+   "price_gbp": 35080,
    "source": "coingecko"
   },
   "ETH": {
-   "as_of": "2026-12-15T03:43:26+00:00",
-   "price_gbp": 1074.68,
+   "as_of": "2026-12-15T15:24:34+00:00",
+   "price_gbp": 1078.6,
    "source": "coingecko"
   }
  },
@@ -31,13 +31,13 @@
    "source": "ft"
   },
   "GB00B2PB2C75": {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-15",
      "currency": "GBX",
-     "price_gbp": 2.9866,
-     "raw": 298.66,
+     "price_gbp": 2.9788,
+     "raw": 297.88,
      "ref": "GB00B2PB2C75:GBP"
     },
     "yahoo": {
@@ -45,7 +45,7 @@
     }
    },
    "name": "7IM AAP Adventurous C Acc",
-   "price_gbp": 2.9866,
+   "price_gbp": 2.9788,
    "source": "ft"
   },
   "GB00B2Q6HW61": {
@@ -121,13 +121,13 @@
    "source": "ft"
   },
   "GB00B5B74S01": {
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-14",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-14",
      "currency": "GBP",
-     "price_gbp": 985.04,
-     "raw": 985.04,
+     "price_gbp": 979.17,
+     "raw": 979.17,
      "ref": "GB00B5B74S01:GBP"
     },
     "yahoo": {
@@ -135,7 +135,7 @@
     }
    },
    "name": "Vanguard US Equity Index Inc",
-   "price_gbp": 985.04,
+   "price_gbp": 979.17,
    "source": "ft"
   },
   "GB00B5MQXC30": {
@@ -319,5 +319,5 @@
    "source": "ft"
   }
  },
- "generated_at": "2026-12-15T03:43:26+00:00"
+ "generated_at": "2026-12-15T15:24:48+00:00"
 }
