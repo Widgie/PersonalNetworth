@@ -1,25 +1,25 @@
 {
  "crypto": {
   "BTC": {
-   "as_of": "2026-12-16T17:59:57+00:00",
-   "price_gbp": 33534,
+   "as_of": "2026-12-17T01:46:42+00:00",
+   "price_gbp": 35386,
    "source": "coingecko"
   },
   "ETH": {
-   "as_of": "2026-12-16T18:00:18+00:00",
-   "price_gbp": 1032.51,
+   "as_of": "2026-12-17T01:46:42+00:00",
+   "price_gbp": 1091.19,
    "source": "coingecko"
   }
  },
  "funds": {
   "GB00B0CNH270": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "currency": "GBX",
-     "price_gbp": 1.1420000000000001,
-     "raw": 114.2,
+     "price_gbp": 1.136,
+     "raw": 113.6,
      "ref": "GB00B0CNH270:GBP"
     },
     "yahoo": {
@@ -27,7 +27,7 @@
     }
    },
    "name": "L&G Global Health & Pharmaceuticals Index I Inc",
-   "price_gbp": 1.1420000000000001,
+   "price_gbp": 1.136,
    "source": "ft"
   },
   "GB00B2PB2C75": {
@@ -49,13 +49,13 @@
    "source": "ft"
   },
   "GB00B2Q6HW61": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "currency": "GBX",
-     "price_gbp": 3.5389999999999997,
-     "raw": 353.9,
+     "price_gbp": 3.517,
+     "raw": 351.7,
      "ref": "GB00B2Q6HW61:GBP"
     },
     "yahoo": {
@@ -63,7 +63,7 @@
     }
    },
    "name": "L&G International Index Trust I Acc",
-   "price_gbp": 3.5389999999999997,
+   "price_gbp": 3.517,
    "source": "ft"
   },
   "GB00B4TL2D89": {
@@ -103,13 +103,13 @@
    "source": "ft"
   },
   "GB00B5B74684": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "currency": "GBP",
-     "price_gbp": 238.67,
-     "raw": 238.67,
+     "price_gbp": 235.7,
+     "raw": 235.7,
      "ref": "GB00B5B74684:GBP"
     },
     "yahoo": {
@@ -117,17 +117,17 @@
     }
    },
    "name": "Vanguard FTSE UK Equity Income Index Inc",
-   "price_gbp": 238.67,
+   "price_gbp": 235.7,
    "source": "ft"
   },
   "GB00B5B74S01": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "currency": "GBP",
-     "price_gbp": 968.23,
-     "raw": 968.23,
+     "price_gbp": 986.99,
+     "raw": 986.99,
      "ref": "GB00B5B74S01:GBP"
     },
     "yahoo": {
@@ -135,7 +135,7 @@
     }
    },
    "name": "Vanguard US Equity Index Inc",
-   "price_gbp": 968.23,
+   "price_gbp": 986.99,
    "source": "ft"
   },
   "GB00B5MQXC30": {
@@ -247,13 +247,13 @@
    "source": "ft"
   },
   "GB00B83LW328": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "currency": "GBX",
-     "price_gbp": 6.39,
-     "raw": 639.0,
+     "price_gbp": 6.348,
+     "raw": 634.8,
      "ref": "GB00B83LW328:GBX"
     },
     "yahoo": {
@@ -261,7 +261,7 @@
     }
    },
    "name": "L&G Global Equity Index I Acc",
-   "price_gbp": 6.39,
+   "price_gbp": 6.348,
    "source": "ft"
   },
   "GB00BJS8SF95": {
@@ -319,5 +319,5 @@
    "source": "ft"
   }
  },
- "generated_at": "2026-12-16T18:00:09+00:00"
+ "generated_at": "2026-12-17T01:46:45+00:00"
 }
