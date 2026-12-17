@@ -1,6 +1,6 @@
 # Feed report
 
-Generated 2026-12-17T01:46:45+00:00
+Generated 2026-12-17T14:25:21+00:00
 
 Funds priced: 17/17
 
@@ -29,13 +29,13 @@ Funds priced: 17/17
 ```
 {
  "BTC": {
-  "price_gbp": 35386,
-  "as_of": "2026-12-17T01:46:42+00:00",
+  "price_gbp": 35492,
+  "as_of": "2026-12-17T14:25:20+00:00",
   "source": "coingecko"
  },
  "ETH": {
-  "price_gbp": 1091.19,
-  "as_of": "2026-12-17T01:46:42+00:00",
+  "price_gbp": 1130.15,
+  "as_of": "2026-12-17T14:25:20+00:00",
   "source": "coingecko"
  }
 }
