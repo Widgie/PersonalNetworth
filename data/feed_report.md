@@ -1,12 +1,12 @@
 # Feed report
 
-Generated 2026-12-19T13:16:47+00:00
+Generated 2026-12-21T16:54:39+00:00
 
 Funds priced: 17/17
 
 | ISIN | Fund | ft | yahoo |
 |---|---|---|---|
-| GB00B2PB2C75 | 7IM AAP Adventurous C Acc | 301.24 GBX @ 2026-12-18 | FAIL |
+| GB00B2PB2C75 | 7IM AAP Adventurous C Acc | 305.25 GBX @ 2026-12-21 | FAIL |
 | GB00B4W52V57 | AXA Framlington Global Technology Z Acc | 1165.0 GBX @ 2026-12-18 | FAIL |
 | GB00B6WZJX05 | AXA Framlington Health Z Acc | 511.9 GBX @ 2026-12-18 | FAIL |
 | GB00BJS8SF95 | Fidelity Index UK P Acc | 249.87 GBX @ 2026-12-18 | FAIL |
@@ -29,13 +29,13 @@ Funds priced: 17/17
 ```
 {
  "BTC": {
-  "price_gbp": 37017,
-  "as_of": "2026-12-19T13:16:51+00:00",
+  "price_gbp": 35377,
+  "as_of": "2026-12-21T16:54:42+00:00",
   "source": "coingecko"
  },
  "ETH": {
-  "price_gbp": 1223.91,
-  "as_of": "2026-12-19T13:16:51+00:00",
+  "price_gbp": 1161.47,
+  "as_of": "2026-12-21T16:54:30+00:00",
   "source": "coingecko"
  }
 }
