@@ -1,13 +1,13 @@
 {
  "crypto": {
   "BTC": {
-   "as_of": "2026-12-22T02:39:48+00:00",
-   "price_gbp": 35603,
+   "as_of": "2026-12-22T15:01:58+00:00",
+   "price_gbp": 35520,
    "source": "coingecko"
   },
   "ETH": {
-   "as_of": "2026-12-22T02:39:29+00:00",
-   "price_gbp": 1175.73,
+   "as_of": "2026-12-22T15:01:58+00:00",
+   "price_gbp": 1151.05,
    "source": "coingecko"
   }
  },
@@ -121,13 +121,13 @@
    "source": "ft"
   },
   "GB00B5B74S01": {
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-21",
      "currency": "GBP",
-     "price_gbp": 1029.1,
-     "raw": 1029.1,
+     "price_gbp": 1035.42,
+     "raw": 1035.42,
      "ref": "GB00B5B74S01:GBP"
     },
     "yahoo": {
@@ -135,7 +135,7 @@
     }
    },
    "name": "Vanguard US Equity Index Inc",
-   "price_gbp": 1029.1,
+   "price_gbp": 1035.42,
    "source": "ft"
   },
   "GB00B5MQXC30": {
@@ -319,5 +319,5 @@
    "source": "ft"
   }
  },
- "generated_at": "2026-12-22T02:39:46+00:00"
+ "generated_at": "2026-12-22T15:01:59+00:00"
 }
