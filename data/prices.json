@@ -1,13 +1,13 @@
 {
  "crypto": {
   "BTC": {
-   "as_of": "2026-12-24T01:26:19+00:00",
-   "price_gbp": 36938,
+   "as_of": "2026-12-24T14:53:21+00:00",
+   "price_gbp": 38200,
    "source": "coingecko"
   },
   "ETH": {
-   "as_of": "2026-12-24T01:26:32+00:00",
-   "price_gbp": 1198.14,
+   "as_of": "2026-12-24T14:53:21+00:00",
+   "price_gbp": 1229.56,
    "source": "coingecko"
   }
  },
@@ -211,22 +211,15 @@
    "source": "ft"
   },
   "GB00B7PHDP01": {
-   "as_of": "2026-12-23",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-23",
-     "currency": "GBP",
-     "price_gbp": 2.45,
-     "raw": 2.45,
-     "ref": "GB00B7PHDP01:GBP"
+     "error": "TimeoutError: The read operation timed out"
     },
     "yahoo": {
      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
    },
-   "name": "HSBC Global Strategy Balanced C Inc",
-   "price_gbp": 2.45,
-   "source": "ft"
+   "name": "HSBC Global Strategy Balanced C Inc"
   },
   "GB00B80QGT40": {
    "as_of": "2026-12-23",
@@ -319,5 +312,5 @@
    "source": "ft"
   }
  },
- "generated_at": "2026-12-24T01:26:31+00:00"
+ "generated_at": "2026-12-24T14:53:02+00:00"
 }

@@ -1,8 +1,8 @@
 # Feed report
 
-Generated 2026-12-24T01:26:31+00:00
+Generated 2026-12-24T14:53:02+00:00
 
-Funds priced: 17/17
+Funds priced: 16/17
 
 | ISIN | Fund | ft | yahoo |
 |---|---|---|---|
@@ -17,7 +17,7 @@ Funds priced: 17/17
 | GB00BRJZVL27 | AXA Framlington Biotech Z Inc | 246.9 GBX @ 2026-12-23 | FAIL |
 | GB00B5MQXC30 | AXA Framlington Global Technology Z Inc | 1162.0 GBX @ 2026-12-23 | FAIL |
 | GB00BP8RY614 | Fidelity Index UK P Inc | 168.6 GBX @ 2026-12-23 | FAIL |
-| GB00B7PHDP01 | HSBC Global Strategy Balanced C Inc | 2.45 GBP @ 2026-12-23 | FAIL |
+| GB00B7PHDP01 | HSBC Global Strategy Balanced C Inc | FAIL | FAIL |
 | GB00B80QGT40 | HSBC Pacific Index C Acc | 9.63 GBP @ 2026-12-23 | FAIL |
 | GB00B6QR2553 | Jupiter UK Income I Inc | 837.66 GBX @ 2026-12-23 | FAIL |
 | GB00B83LW328 | L&G Global Equity Index I Acc | 672.0 GBX @ 2026-12-23 | FAIL |
@@ -29,13 +29,13 @@ Funds priced: 17/17
 ```
 {
  "BTC": {
-  "price_gbp": 36938,
-  "as_of": "2026-12-24T01:26:19+00:00",
+  "price_gbp": 38200,
+  "as_of": "2026-12-24T14:53:21+00:00",
   "source": "coingecko"
  },
  "ETH": {
-  "price_gbp": 1198.14,
-  "as_of": "2026-12-24T01:26:32+00:00",
+  "price_gbp": 1229.56,
+  "as_of": "2026-12-24T14:53:21+00:00",
   "source": "coingecko"
  }
 }
