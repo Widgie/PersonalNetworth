@@ -1,25 +1,25 @@
 {
  "crypto": {
   "BTC": {
-   "as_of": "2026-12-30T01:51:49+00:00",
-   "price_gbp": 37841,
+   "as_of": "2026-12-30T15:15:05+00:00",
+   "price_gbp": 38481,
    "source": "coingecko"
   },
   "ETH": {
-   "as_of": "2026-12-30T01:51:49+00:00",
-   "price_gbp": 1210.15,
+   "as_of": "2026-12-30T15:15:05+00:00",
+   "price_gbp": 1245.39,
    "source": "coingecko"
   }
  },
  "funds": {
   "GB00B0CNH270": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 1.165,
-     "raw": 116.5,
+     "price_gbp": 1.173,
+     "raw": 117.3,
      "ref": "GB00B0CNH270:GBP"
     },
     "yahoo": {
@@ -27,17 +27,17 @@
     }
    },
    "name": "L&G Global Health & Pharmaceuticals Index I Inc",
-   "price_gbp": 1.165,
+   "price_gbp": 1.173,
    "source": "ft"
   },
   "GB00B2PB2C75": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 3.0893,
-     "raw": 308.93,
+     "price_gbp": 3.0945,
+     "raw": 309.45,
      "ref": "GB00B2PB2C75:GBP"
     },
     "yahoo": {
@@ -45,17 +45,17 @@
     }
    },
    "name": "7IM AAP Adventurous C Acc",
-   "price_gbp": 3.0893,
+   "price_gbp": 3.0945,
    "source": "ft"
   },
   "GB00B2Q6HW61": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 3.73,
-     "raw": 373.0,
+     "price_gbp": 3.75,
+     "raw": 375.0,
      "ref": "GB00B2Q6HW61:GBP"
     },
     "yahoo": {
@@ -63,17 +63,17 @@
     }
    },
    "name": "L&G International Index Trust I Acc",
-   "price_gbp": 3.73,
+   "price_gbp": 3.75,
    "source": "ft"
   },
   "GB00B4TL2D89": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 1.0816,
-     "raw": 108.16,
+     "price_gbp": 1.0796,
+     "raw": 107.96,
      "ref": "GB00B4TL2D89:GBP"
     },
     "yahoo": {
@@ -81,14 +81,14 @@
     }
    },
    "name": "M&G Emerging Markets Bond I Inc",
-   "price_gbp": 1.0816,
+   "price_gbp": 1.0796,
    "source": "ft"
   },
   "GB00B4W52V57": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
      "price_gbp": 11.73,
      "raw": 1173.0,
@@ -103,13 +103,13 @@
    "source": "ft"
   },
   "GB00B5B74684": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBP",
-     "price_gbp": 243.68,
-     "raw": 243.68,
+     "price_gbp": 245.07,
+     "raw": 245.07,
      "ref": "GB00B5B74684:GBP"
     },
     "yahoo": {
@@ -117,17 +117,17 @@
     }
    },
    "name": "Vanguard FTSE UK Equity Income Index Inc",
-   "price_gbp": 243.68,
+   "price_gbp": 245.07,
    "source": "ft"
   },
   "GB00B5B74S01": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBP",
-     "price_gbp": 1045.0,
-     "raw": 1045.0,
+     "price_gbp": 1041.06,
+     "raw": 1041.06,
      "ref": "GB00B5B74S01:GBP"
     },
     "yahoo": {
@@ -135,17 +135,17 @@
     }
    },
    "name": "Vanguard US Equity Index Inc",
-   "price_gbp": 1045.0,
+   "price_gbp": 1041.06,
    "source": "ft"
   },
   "GB00B5MQXC30": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 11.74,
-     "raw": 1174.0,
+     "price_gbp": 11.73,
+     "raw": 1173.0,
      "ref": "GB00B5MQXC30:GBP"
     },
     "yahoo": {
@@ -153,17 +153,17 @@
     }
    },
    "name": "AXA Framlington Global Technology Z Inc",
-   "price_gbp": 11.74,
+   "price_gbp": 11.73,
    "source": "ft"
   },
   "GB00B6QR2553": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 8.4592,
-     "raw": 845.92,
+     "price_gbp": 8.472999999999999,
+     "raw": 847.3,
      "ref": "GB00B6QR2553:GBP"
     },
     "yahoo": {
@@ -171,17 +171,17 @@
     }
    },
    "name": "Jupiter UK Income I Inc",
-   "price_gbp": 8.4592,
+   "price_gbp": 8.472999999999999,
    "source": "ft"
   },
   "GB00B6WZJX05": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 5.182,
-     "raw": 518.2,
+     "price_gbp": 5.183,
+     "raw": 518.3,
      "ref": "GB00B6WZJX05:GBP"
     },
     "yahoo": {
@@ -189,17 +189,17 @@
     }
    },
    "name": "AXA Framlington Health Z Acc",
-   "price_gbp": 5.182,
+   "price_gbp": 5.183,
    "source": "ft"
   },
   "GB00B706FQ75": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 3.3938,
-     "raw": 339.38,
+     "price_gbp": 3.4001,
+     "raw": 340.01,
      "ref": "GB00B706FQ75:GBP"
     },
     "yahoo": {
@@ -207,14 +207,14 @@
     }
    },
    "name": "M&G Global Strategic Value I Inc",
-   "price_gbp": 3.3938,
+   "price_gbp": 3.4001,
    "source": "ft"
   },
   "GB00B7PHDP01": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBP",
      "price_gbp": 2.46,
      "raw": 2.46,
@@ -229,13 +229,13 @@
    "source": "ft"
   },
   "GB00B80QGT40": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBP",
-     "price_gbp": 9.73,
-     "raw": 9.73,
+     "price_gbp": 9.85,
+     "raw": 9.85,
      "ref": "GB00B80QGT40:GBP"
     },
     "yahoo": {
@@ -243,17 +243,17 @@
     }
    },
    "name": "HSBC Pacific Index C Acc",
-   "price_gbp": 9.73,
+   "price_gbp": 9.85,
    "source": "ft"
   },
   "GB00B83LW328": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 6.731,
-     "raw": 673.1,
+     "price_gbp": 6.765,
+     "raw": 676.5,
      "ref": "GB00B83LW328:GBX"
     },
     "yahoo": {
@@ -261,17 +261,17 @@
     }
    },
    "name": "L&G Global Equity Index I Acc",
-   "price_gbp": 6.731,
+   "price_gbp": 6.765,
    "source": "ft"
   },
   "GB00BJS8SF95": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 2.5694999999999997,
-     "raw": 256.95,
+     "price_gbp": 2.5692000000000004,
+     "raw": 256.92,
      "ref": "GB00BJS8SF95:GBP"
     },
     "yahoo": {
@@ -279,17 +279,17 @@
     }
    },
    "name": "Fidelity Index UK P Acc",
-   "price_gbp": 2.5694999999999997,
+   "price_gbp": 2.5692000000000004,
    "source": "ft"
   },
   "GB00BP8RY614": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 1.6938,
-     "raw": 169.38,
+     "price_gbp": 1.6936000000000002,
+     "raw": 169.36,
      "ref": "GB00BP8RY614:GBX"
     },
     "yahoo": {
@@ -297,17 +297,17 @@
     }
    },
    "name": "Fidelity Index UK P Inc",
-   "price_gbp": 1.6938,
+   "price_gbp": 1.6936000000000002,
    "source": "ft"
   },
   "GB00BRJZVL27": {
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-29",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-29",
      "currency": "GBX",
-     "price_gbp": 2.485,
-     "raw": 248.5,
+     "price_gbp": 2.472,
+     "raw": 247.2,
      "ref": "GB00BRJZVL27:GBP"
     },
     "yahoo": {
@@ -315,9 +315,9 @@
     }
    },
    "name": "AXA Framlington Biotech Z Inc",
-   "price_gbp": 2.485,
+   "price_gbp": 2.472,
    "source": "ft"
   }
  },
- "generated_at": "2026-12-30T01:51:50+00:00"
+ "generated_at": "2026-12-30T15:15:04+00:00"
 }
