@@ -1,25 +1,25 @@
 {
  "crypto": {
   "BTC": {
-   "as_of": "2026-12-30T15:15:05+00:00",
-   "price_gbp": 38481,
+   "as_of": "2026-12-31T01:41:57+00:00",
+   "price_gbp": 40104,
    "source": "coingecko"
   },
   "ETH": {
-   "as_of": "2026-12-30T15:15:05+00:00",
-   "price_gbp": 1245.39,
+   "as_of": "2026-12-31T01:41:57+00:00",
+   "price_gbp": 1289.6,
    "source": "coingecko"
   }
  },
  "funds": {
   "GB00B0CNH270": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 1.173,
-     "raw": 117.3,
+     "price_gbp": 1.179,
+     "raw": 117.9,
      "ref": "GB00B0CNH270:GBP"
     },
     "yahoo": {
@@ -27,17 +27,17 @@
     }
    },
    "name": "L&G Global Health & Pharmaceuticals Index I Inc",
-   "price_gbp": 1.173,
+   "price_gbp": 1.179,
    "source": "ft"
   },
   "GB00B2PB2C75": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 3.0945,
-     "raw": 309.45,
+     "price_gbp": 3.1079000000000003,
+     "raw": 310.79,
      "ref": "GB00B2PB2C75:GBP"
     },
     "yahoo": {
@@ -45,17 +45,17 @@
     }
    },
    "name": "7IM AAP Adventurous C Acc",
-   "price_gbp": 3.0945,
+   "price_gbp": 3.1079000000000003,
    "source": "ft"
   },
   "GB00B2Q6HW61": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 3.75,
-     "raw": 375.0,
+     "price_gbp": 3.761,
+     "raw": 376.1,
      "ref": "GB00B2Q6HW61:GBP"
     },
     "yahoo": {
@@ -63,17 +63,17 @@
     }
    },
    "name": "L&G International Index Trust I Acc",
-   "price_gbp": 3.75,
+   "price_gbp": 3.761,
    "source": "ft"
   },
   "GB00B4TL2D89": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 1.0796,
-     "raw": 107.96,
+     "price_gbp": 1.0865,
+     "raw": 108.65,
      "ref": "GB00B4TL2D89:GBP"
     },
     "yahoo": {
@@ -81,14 +81,14 @@
     }
    },
    "name": "M&G Emerging Markets Bond I Inc",
-   "price_gbp": 1.0796,
+   "price_gbp": 1.0865,
    "source": "ft"
   },
   "GB00B4W52V57": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
      "price_gbp": 11.73,
      "raw": 1173.0,
@@ -103,13 +103,13 @@
    "source": "ft"
   },
   "GB00B5B74684": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBP",
-     "price_gbp": 245.07,
-     "raw": 245.07,
+     "price_gbp": 245.04,
+     "raw": 245.04,
      "ref": "GB00B5B74684:GBP"
     },
     "yahoo": {
@@ -117,7 +117,7 @@
     }
    },
    "name": "Vanguard FTSE UK Equity Income Index Inc",
-   "price_gbp": 245.07,
+   "price_gbp": 245.04,
    "source": "ft"
   },
   "GB00B5B74S01": {
@@ -139,10 +139,10 @@
    "source": "ft"
   },
   "GB00B5MQXC30": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
      "price_gbp": 11.73,
      "raw": 1173.0,
@@ -157,13 +157,13 @@
    "source": "ft"
   },
   "GB00B6QR2553": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 8.472999999999999,
-     "raw": 847.3,
+     "price_gbp": 8.482000000000001,
+     "raw": 848.2,
      "ref": "GB00B6QR2553:GBP"
     },
     "yahoo": {
@@ -171,17 +171,17 @@
     }
    },
    "name": "Jupiter UK Income I Inc",
-   "price_gbp": 8.472999999999999,
+   "price_gbp": 8.482000000000001,
    "source": "ft"
   },
   "GB00B6WZJX05": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 5.183,
-     "raw": 518.3,
+     "price_gbp": 5.2139999999999995,
+     "raw": 521.4,
      "ref": "GB00B6WZJX05:GBP"
     },
     "yahoo": {
@@ -189,17 +189,17 @@
     }
    },
    "name": "AXA Framlington Health Z Acc",
-   "price_gbp": 5.183,
+   "price_gbp": 5.2139999999999995,
    "source": "ft"
   },
   "GB00B706FQ75": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 3.4001,
-     "raw": 340.01,
+     "price_gbp": 3.4249,
+     "raw": 342.49,
      "ref": "GB00B706FQ75:GBP"
     },
     "yahoo": {
@@ -207,17 +207,17 @@
     }
    },
    "name": "M&G Global Strategic Value I Inc",
-   "price_gbp": 3.4001,
+   "price_gbp": 3.4249,
    "source": "ft"
   },
   "GB00B7PHDP01": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBP",
-     "price_gbp": 2.46,
-     "raw": 2.46,
+     "price_gbp": 2.47,
+     "raw": 2.47,
      "ref": "GB00B7PHDP01:GBP"
     },
     "yahoo": {
@@ -225,17 +225,17 @@
     }
    },
    "name": "HSBC Global Strategy Balanced C Inc",
-   "price_gbp": 2.46,
+   "price_gbp": 2.47,
    "source": "ft"
   },
   "GB00B80QGT40": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBP",
-     "price_gbp": 9.85,
-     "raw": 9.85,
+     "price_gbp": 9.87,
+     "raw": 9.87,
      "ref": "GB00B80QGT40:GBP"
     },
     "yahoo": {
@@ -243,17 +243,17 @@
     }
    },
    "name": "HSBC Pacific Index C Acc",
-   "price_gbp": 9.85,
+   "price_gbp": 9.87,
    "source": "ft"
   },
   "GB00B83LW328": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 6.765,
-     "raw": 676.5,
+     "price_gbp": 6.785,
+     "raw": 678.5,
      "ref": "GB00B83LW328:GBX"
     },
     "yahoo": {
@@ -261,17 +261,17 @@
     }
    },
    "name": "L&G Global Equity Index I Acc",
-   "price_gbp": 6.765,
+   "price_gbp": 6.785,
    "source": "ft"
   },
   "GB00BJS8SF95": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 2.5692000000000004,
-     "raw": 256.92,
+     "price_gbp": 2.5732,
+     "raw": 257.32,
      "ref": "GB00BJS8SF95:GBP"
     },
     "yahoo": {
@@ -279,17 +279,17 @@
     }
    },
    "name": "Fidelity Index UK P Acc",
-   "price_gbp": 2.5692000000000004,
+   "price_gbp": 2.5732,
    "source": "ft"
   },
   "GB00BP8RY614": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 1.6936000000000002,
-     "raw": 169.36,
+     "price_gbp": 1.6963,
+     "raw": 169.63,
      "ref": "GB00BP8RY614:GBX"
     },
     "yahoo": {
@@ -297,17 +297,17 @@
     }
    },
    "name": "Fidelity Index UK P Inc",
-   "price_gbp": 1.6936000000000002,
+   "price_gbp": 1.6963,
    "source": "ft"
   },
   "GB00BRJZVL27": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBX",
-     "price_gbp": 2.472,
-     "raw": 247.2,
+     "price_gbp": 2.492,
+     "raw": 249.2,
      "ref": "GB00BRJZVL27:GBP"
     },
     "yahoo": {
@@ -315,9 +315,9 @@
     }
    },
    "name": "AXA Framlington Biotech Z Inc",
-   "price_gbp": 2.472,
+   "price_gbp": 2.492,
    "source": "ft"
   }
  },
- "generated_at": "2026-12-30T15:15:04+00:00"
+ "generated_at": "2026-12-31T01:42:06+00:00"
 }
