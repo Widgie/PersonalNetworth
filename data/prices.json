@@ -1,13 +1,13 @@
 {
  "crypto": {
   "BTC": {
-   "as_of": "2026-12-31T01:41:57+00:00",
-   "price_gbp": 40104,
+   "as_of": "2026-12-31T15:20:44+00:00",
+   "price_gbp": 39660,
    "source": "coingecko"
   },
   "ETH": {
-   "as_of": "2026-12-31T01:41:57+00:00",
-   "price_gbp": 1289.6,
+   "as_of": "2026-12-31T15:20:44+00:00",
+   "price_gbp": 1280.51,
    "source": "coingecko"
   }
  },
@@ -31,13 +31,13 @@
    "source": "ft"
   },
   "GB00B2PB2C75": {
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "currency": "GBX",
-     "price_gbp": 3.1079000000000003,
-     "raw": 310.79,
+     "price_gbp": 3.1001,
+     "raw": 310.01,
      "ref": "GB00B2PB2C75:GBP"
     },
     "yahoo": {
@@ -45,7 +45,7 @@
     }
    },
    "name": "7IM AAP Adventurous C Acc",
-   "price_gbp": 3.1079000000000003,
+   "price_gbp": 3.1001,
    "source": "ft"
   },
   "GB00B2Q6HW61": {
@@ -121,13 +121,13 @@
    "source": "ft"
   },
   "GB00B5B74S01": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "currency": "GBP",
-     "price_gbp": 1041.06,
-     "raw": 1041.06,
+     "price_gbp": 1035.64,
+     "raw": 1035.64,
      "ref": "GB00B5B74S01:GBP"
     },
     "yahoo": {
@@ -135,7 +135,7 @@
     }
    },
    "name": "Vanguard US Equity Index Inc",
-   "price_gbp": 1041.06,
+   "price_gbp": 1035.64,
    "source": "ft"
   },
   "GB00B5MQXC30": {
@@ -157,13 +157,13 @@
    "source": "ft"
   },
   "GB00B6QR2553": {
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "currency": "GBX",
-     "price_gbp": 8.482000000000001,
-     "raw": 848.2,
+     "price_gbp": 8.4403,
+     "raw": 844.03,
      "ref": "GB00B6QR2553:GBP"
     },
     "yahoo": {
@@ -171,7 +171,7 @@
     }
    },
    "name": "Jupiter UK Income I Inc",
-   "price_gbp": 8.482000000000001,
+   "price_gbp": 8.4403,
    "source": "ft"
   },
   "GB00B6WZJX05": {
@@ -265,13 +265,13 @@
    "source": "ft"
   },
   "GB00BJS8SF95": {
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "currency": "GBX",
-     "price_gbp": 2.5732,
-     "raw": 257.32,
+     "price_gbp": 2.5706,
+     "raw": 257.06,
      "ref": "GB00BJS8SF95:GBP"
     },
     "yahoo": {
@@ -279,17 +279,17 @@
     }
    },
    "name": "Fidelity Index UK P Acc",
-   "price_gbp": 2.5732,
+   "price_gbp": 2.5706,
    "source": "ft"
   },
   "GB00BP8RY614": {
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "candidates": {
     "ft": {
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "currency": "GBX",
-     "price_gbp": 1.6963,
-     "raw": 169.63,
+     "price_gbp": 1.6945,
+     "raw": 169.45,
      "ref": "GB00BP8RY614:GBX"
     },
     "yahoo": {
@@ -297,7 +297,7 @@
     }
    },
    "name": "Fidelity Index UK P Inc",
-   "price_gbp": 1.6963,
+   "price_gbp": 1.6945,
    "source": "ft"
   },
   "GB00BRJZVL27": {
@@ -319,5 +319,5 @@
    "source": "ft"
   }
  },
- "generated_at": "2026-12-31T01:42:06+00:00"
+ "generated_at": "2026-12-31T15:20:34+00:00"
 }
