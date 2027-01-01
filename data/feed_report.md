@@ -1,6 +1,6 @@
 # Feed report
 
-Generated 2027-01-01T01:53:53+00:00
+Generated 2027-01-01T15:51:34+00:00
 
 Funds priced: 17/17
 
@@ -22,20 +22,20 @@ Funds priced: 17/17
 | GB00B6QR2553 | Jupiter UK Income I Inc | 844.03 GBX @ 2026-12-31 | FAIL |
 | GB00B83LW328 | L&G Global Equity Index I Acc | 673.0 GBX @ 2026-12-31 | FAIL |
 | GB00B0CNH270 | L&G Global Health & Pharmaceuticals Index I Inc | 117.3 GBX @ 2026-12-31 | FAIL |
-| GB00B5B74S01 | Vanguard US Equity Index Inc | 1035.64 GBP @ 2026-12-30 | FAIL |
+| GB00B5B74S01 | Vanguard US Equity Index Inc | 1029.39 GBP @ 2026-12-31 | FAIL |
 
 ## Crypto
 
 ```
 {
  "BTC": {
-  "price_gbp": 38816,
-  "as_of": "2027-01-01T01:53:36+00:00",
+  "price_gbp": 38629,
+  "as_of": "2027-01-01T15:51:30+00:00",
   "source": "coingecko"
  },
  "ETH": {
-  "price_gbp": 1253.39,
-  "as_of": "2027-01-01T01:53:36+00:00",
+  "price_gbp": 1272.39,
+  "as_of": "2027-01-01T15:51:30+00:00",
   "source": "coingecko"
  }
 }
